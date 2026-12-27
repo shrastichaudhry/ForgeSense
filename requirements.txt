@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+ucimlrepo
+joblib
+streamlit
+plotly
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
